@@ -1,0 +1,7 @@
+{
+  "name": "deployment version FCL V 1.0",
+  "description": "A professional caregiver management dashboard with PIN-pad security, midnight-lock logic, and breach tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
